@@ -3,81 +3,435 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kamrul Islam Chy | Cybersecurity</title>
+<meta name="description" content="Kamrul Islam Chy - Aspiring Cybersecurity Enthusiast and technology learner.">
+<meta name="theme-color" content="#080d0b">
+<title>Kamrul Islam Chy | Cybersecurity Portfolio</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#080d0b;color:#e7f5ec;font-family:Arial,sans-serif;line-height:1.7}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #193c2b}
-.logo{color:#39ff88;font-weight:bold;font-size:20px}
-nav a{color:#ddd;text-decoration:none;margin-left:18px}
-nav a:hover{color:#39ff88}
-.hero{min-height:75vh;padding:100px 10%;display:flex;flex-direction:column;justify-content:center}
-.tag{color:#39ff88}
-h1{font-size:clamp(38px,7vw,68px);line-height:1.2}
-h1 span{color:#39ff88}
-.hero p{max-width:600px;color:#b5c8bb;margin:20px 0}
-.btn{display:inline-block;padding:12px 22px;background:#39ff88;color:#06120a;text-decoration:none;font-weight:bold;border-radius:5px;width:fit-content}
-section{padding:65px 10%}
-h2{color:#39ff88;font-size:30px;margin-bottom:20px}
-.card{background:#101b15;border:1px solid #244532;padding:22px;border-radius:10px;margin:12px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.card h3{color:#39ff88;margin-bottom:10px}
-.card p{color:#bac9be}
-footer{text-align:center;padding:25px;border-top:1px solid #193c2b;color:#9bad9f}
-@media(max-width:600px){header{flex-direction:column;gap:12px}nav a{margin:0 7px}}
+:root {
+  --bg: #080d0b;
+  --panel: #101a14;
+  --green: #39ff88;
+  --text: #e9f5ed;
+  --muted: #9eafa3;
+  --border: #203d2b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+a { color: inherit; }
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(8,13,11,.95);
+  border-bottom: 1px solid var(--border);
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--green);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { color: var(--green); }
+
+.hero {
+  min-height: 88vh;
+  padding: 90px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 80% 40%, #12351f 0%, transparent 48%);
+}
+
+.eyebrow {
+  color: var(--green);
+  letter-spacing: 3px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.avatar {
+  width: 85px;
+  height: 85px;
+  border: 2px solid var(--green);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--green);
+  font-size: 28px;
+  font-weight: bold;
+  margin: 24px 0;
+  background: var(--panel);
+  box-shadow: 0 0 25px #39ff8830;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 68px);
+  line-height: 1.15;
+  margin: 12px 0;
+}
+
+h1 span, .green { color: var(--green); }
+
+.hero h2 {
+  color: var(--muted);
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.hero p {
+  max-width: 650px;
+  color: var(--muted);
+  margin: 20px 0 28px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  background: var(--green);
+  color: #07120b;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.button:hover {
+  box-shadow: 0 0 22px #39ff8860;
+}
+
+.terminal {
+  max-width: 560px;
+  background: #050907;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 18px;
+  margin-top: 42px;
+  font-family: monospace;
+  color: var(--green);
+}
+
+.terminal small {
+  color: var(--muted);
+  display: block;
+  margin-bottom: 12px;
+}
+
+section { padding: 85px 10%; }
+
+.section-title {
+  color: var(--green);
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.section-intro {
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 24px;
+  border-radius: 10px;
+  transition: .25s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--green);
+}
+
+.card h3 {
+  color: var(--green);
+  margin-bottom: 10px;
+}
+
+.card p { color: var(--muted); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.skill {
+  margin: 16px 0;
+}
+
+.skill-name {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.track {
+  height: 7px;
+  background: #26362c;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+
+.track span {
+  display: block;
+  height: 100%;
+  width: 15%;
+  background: var(--green);
+  border-radius: 10px;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+.contact-box {
+  text-align: center;
+  padding: 45px 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 28px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media(max-width:650px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+  nav {
+    gap: 13px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  nav a { font-size: 12px; }
+  .hero { min-height: 75vh; }
+  section { padding: 65px 7%; }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">KAMRUL.CYBER</div>
-<nav>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-</nav>
+  <div class="logo">KAMRUL<span style="color:white">.CYBER</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<div class="hero">
-<p class="tag">WELCOME TO MY DIGITAL WORLD</p>
-<h1>Hi, I'm <span>Kamrul Islam Chy</span></h1>
-<h3>Aspiring Cybersecurity Enthusiast</h3>
-<p>I am learning cybersecurity, ethical hacking, Linux, networking and digital security. My goal is to build skills and contribute to a safer digital world.</p>
-<a class="btn" href="#about">Explore My Portfolio</a>
-</div>
+<main>
+
+<section class="hero" id="home">
+  <div class="eyebrow">Welcome to my digital world</div>
+
+  <div class="avatar">KC</div>
+
+  <h1>Kamrul Islam <span>Chy</span></h1>
+
+  <h2>Aspiring Cybersecurity Enthusiast</h2>
+
+  <p>
+    I am a beginner exploring the world of cybersecurity,
+    ethical hacking, Linux and computer networking.
+    My goal is to develop practical skills and contribute
+    to a safer digital world.
+  </p>
+
+  <a class="button" href="#about">Explore My Portfolio →</a>
+
+  <div class="terminal">
+    <small>● ● ● &nbsp; kamrul-terminal</small>
+    <div><span>$</span> whoami</div>
+    <div>Kamrul Islam Chy</div>
+    <br>
+    <div><span>$</span> current_status</div>
+    <div>Learning Cybersecurity...</div>
+    <br>
+    <div><span>$</span> mission</div>
+    <div>Learn. Practice. Secure.</div>
+  </div>
+</section>
 
 <section id="about">
-<h2>About Me</h2>
-<div class="card">
-<p>Hello! I'm Kamrul Islam Chy. I am a beginner in cybersecurity and passionate about technology, ethical hacking and computer security. I believe in learning, practising and using technology responsibly.</p>
-</div>
+  <h2 class="section-title">01. About Me</h2>
+  <p class="section-intro">Get to know me</p>
+
+  <div class="card">
+    <h3>Hello, I'm Kamrul Islam Chy.</h3>
+    <p>
+      I am an aspiring cybersecurity enthusiast with a
+      growing interest in ethical hacking and information
+      security. I am currently at the beginner stage of my
+      learning journey.
+      <br><br>
+      I enjoy exploring technology, understanding how
+      computer systems work and learning how to protect
+      digital information.
+      <br><br>
+      I believe in continuous learning, responsible
+      practice and ethical use of technology.
+    </p>
+  </div>
 </section>
 
 <section id="skills">
-<h2>My Learning Skills</h2>
-<div class="grid">
-<div class="card"><h3>Linux</h3><p>Learning Linux commands and system basics.</p></div>
-<div class="card"><h3>Networking</h3><p>Learning IP, DNS, TCP/IP and networking basics.</p></div>
-<div class="card"><h3>Cybersecurity</h3><p>Studying security concepts and online safety.</p></div>
-<div class="card"><h3>Ethical Hacking</h3><p>Exploring legal and authorised security testing.</p></div>
-</div>
+  <h2 class="section-title">02. Learning Skills</h2>
+  <p class="section-intro">
+    Technologies and topics I am currently exploring.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Linux</h3>
+      <p>Learning Linux commands, terminal usage and operating system basics.</p>
+    </div>
+
+    <div class="card">
+      <h3>Networking</h3>
+      <p>Exploring IP addresses, DNS, TCP/IP and network fundamentals.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cybersecurity</h3>
+      <p>Studying security principles, digital safety and threat awareness.</p>
+    </div>
+
+    <div class="card">
+      <h3>Python</h3>
+      <p>Planning to learn programming and basic automation.</p>
+    </div>
+
+    <div class="card">
+      <h3>Ethical Hacking</h3>
+      <p>Exploring authorised security testing and ethical practices.</p>
+    </div>
+
+    <div class="card">
+      <h3>Web Technology</h3>
+      <p>Learning HTML and CSS to understand how websites work.</p>
+    </div>
+  </div>
+
+  <p class="note">
+    Note: These are learning areas, not professional certifications
+    or claims of advanced practical experience.
+  </p>
 </section>
 
 <section id="projects">
-<h2>My Projects</h2>
-<div class="grid">
-<div class="card"><h3>Portfolio Website</h3><p>My first personal website built using HTML and CSS.</p></div>
-<div class="card"><h3>Coming Soon</h3><p>More cybersecurity practice projects will be added here.</p></div>
-</div>
+  <h2 class="section-title">03. Projects & Practice</h2>
+  <p class="section-intro">
+    My learning projects and future practice goals.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Personal Portfolio</h3>
+      <p>
+        My first personal website, built using HTML and CSS
+        and published with GitHub Pages.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Linux Practice</h3>
+      <p>
+        A learning goal: practise Linux commands in a safe
+        local environment.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Networking Lab</h3>
+      <p>
+        A learning goal: explore networking fundamentals
+        through authorised practice.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="goals">
+  <h2 class="section-title">04. My Goals</h2>
+  <div class="card">
+    <p>
+      My goal is to build a strong foundation in computer
+      science, Linux, networking and cybersecurity.
+      I want to improve through consistent learning,
+      legal hands-on labs and real projects.
+    </p>
+  </div>
 </section>
 
 <section id="contact">
-<h2>Contact Me</h2>
-<div class="card">
-<p>Interested in technology and cybersecurity?</p>
-<p>Thank you for visiting my portfolio!</p>
-</div>
+  <h2 class="section-title">05. Contact Me</h2>
+  <div class="card contact-box">
+    <h3>Let's Connect</h3>
+    <p>
+      Interested in technology and cybersecurity?
+      Feel free to contact me by email.
+    </p>
+    <br>
+    <a class="button"
+       href="mailto:kamrulislamchy41@gmail.com">
+       Send Me an Email →
+    </a>
+    <p class="note">
+      Replace the placeholder with your real email address.
+    </p>
+  </div>
 </section>
 
-<footer>© 2026 Kamrul Islam Chy | Learning Cybersecurity</footer>
+</main>
+
+<footer>
+  © 2026 Kamrul Islam Chy. Built with HTML & CSS.
+  <br>
+  Learning Cybersecurity • Using Technology Responsibly
+</footer>
+
 </body>
 </html>
